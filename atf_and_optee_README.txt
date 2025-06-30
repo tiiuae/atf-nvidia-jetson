@@ -75,7 +75,7 @@ Building the OP-TEE Source Code
 ----------------------------------------------------------------------
 To build the OP-TEE source package, run the the following command:
 
-./optee_src_build.sh -p t<platform>
+./optee_src_build.sh -p t<platform> -t
 
 ----------------------------------------------------------------------
 Building the OP-TEE dtb
